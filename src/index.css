@@ -1,0 +1,134 @@
+body{
+  background-color: #F8FAFC;
+  font-family: arial;
+}
+
+.main-heading{
+  text-align: center;
+}
+
+/* category display */
+
+.display-categories-container {
+  display: flex;
+}
+
+.items-list-container{
+  display: flex;
+}
+
+.categories-btn {
+  margin-right: 20px;
+  margin-left: 6px;
+
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 5px 7px;
+  border-radius: 4px;
+  border: 0.5px solid rgba(0, 0, 0, 0.729);
+  background-color: rgba(219, 219, 219, 0.87);
+}
+
+.categories-btn:hover{
+  background-color: rgba(215, 214, 214, 0.911);
+  cursor: pointer;
+}
+
+.categories-btn:active{
+  background-color: rgba(219, 219, 219, 0.548);
+}
+
+/*item list */
+
+.items-list-container {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.items-list {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr 1.5fr;
+  align-items: center;
+
+  gap: 20px;
+
+  padding: 12px 18px;
+  margin-bottom: 10px;
+
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.items-list span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/*item form*/
+
+.item-name-input,
+.item-cost-input,
+.item-category-input {
+  font-size: 1rem;
+  padding-left: 2px;
+}
+
+.item-name-input{
+  padding-left: 2px;
+  margin-right: 60px;
+  width: 300px;
+}
+
+.item-cost-input {
+  width: 60px;
+  text-align: center;
+  margin-right: 60px;
+}
+
+.item-category-input {
+  width: 90px;
+  text-align: center;
+  margin-right: 60px;
+}
+
+input[type="number"] {
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+.add-btn{
+  font-size: 1rem;
+  padding: 4px 8px;
+  background-color: rgb(161, 239, 44);
+  font-weight: bold;
+  border-radius: 5px;
+  border: 1px solid darkcyan;
+
+  box-shadow: 0 4px 6px rgbsa(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+.add-btn:hover{
+  background-color: rgba(165, 245, 45, 0.75);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+}
+
+.add-btn:active{
+  background-color: rgba(165, 245, 45, 0.521);
+}
+
+.analyse-btn {
+  font-size: 1rem;
+  border-radius: 4px;
+  border: 1px solid black;
+  padding: 8px 10px;
+}
